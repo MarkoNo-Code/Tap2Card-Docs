@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 449 56" width="449" height="56">
+  <!-- Android status bar drawn over the screenshots in .phone. The store screenshots were taken
+       without one, which left an empty band at the top. Units match the 449 px wide screenshots. -->
+  <g fill="#e3eaef">
+    <text x="34" y="35" font-family="Roboto, 'Segoe UI', system-ui, -apple-system, sans-serif"
+          font-size="16" font-weight="500" letter-spacing=".2">9:41</text>
+    <!-- Wi-Fi -->
+    <path d="M354 37 341.3 24.3a18 18 0 0 1 25.4 0Z"/>
+    <!-- Cellular signal -->
+    <path d="M374 37h17V20Z"/>
+    <!-- Battery -->
+    <rect x="401.5" y="17.5" width="4" height="2.5" rx=".8"/>
+    <rect x="399" y="19.5" width="9" height="17.5" rx="1.8"/>
+  </g>
+</svg>

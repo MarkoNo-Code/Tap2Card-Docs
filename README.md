@@ -67,8 +67,13 @@ Seiten änderst, spiegle sie dorthin, sonst laufen die beiden auseinander.
   die andere nachziehen. Das Deutsch duzt und nimmt die Begriffe aus der App
   (`values-de/strings.xml`: „Kontakte“, „Stil“, „Premium-Design“, „NFC-Tag“) und
   kommt ohne ß aus, damit es in Deutschland und der Schweiz gleich gut passt.
-- Den deutschen App-Store-Badge gibt es im Repo noch nicht; beide Seiten zeigen den
-  englischen, wie die Kartenseite.
+- **App-Store-Badges:** `app-store-en.svg` und `app-store-de.svg` sind Apples offizielle
+  Badges (`Download_on_the_App_Store_Badge_…_092917`), unverändert. Der deutsche kommt von
+  `toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/de-de`.
+- **Telefonrahmen:** Die Screenshots haben oben ein leeres Band (ohne Statusleiste
+  aufgenommen) und unten den leeren Gestenbereich. `.phone` zeichnet beides darüber:
+  `assets/img/phone-status.svg` als Statusleiste, die Gestenleiste per CSS. Neue
+  Screenshots ebenfalls ohne Statusleiste aufnehmen, sonst steht sie doppelt da.
 - Aussagen über Funktionen nur, wenn der Code sie trägt (z. B. sucht die Kartensuche
   in Name, Firma und E-Mail).
 

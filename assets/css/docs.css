@@ -614,7 +614,31 @@ img { max-width: 100%; height: auto; display: block; }
   background: #0b1419;
   box-shadow: var(--shadow-md);
 }
+.phone { position: relative; }
 .phone img { width: 100%; aspect-ratio: 449 / 1000; }
+
+/* The store screenshots were taken without Android's status bar and leave the
+   gesture area empty, so a bare frame showed a dark band above and below the
+   app. The frame draws both back in, over every screenshot at once. */
+.phone::before,
+.phone::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.phone::before {
+  inset: 0 0 auto;
+  aspect-ratio: 449 / 56;
+  background: url("../img/phone-status.svg") top / 100% auto no-repeat;
+}
+.phone::after {
+  left: 35%;
+  right: 35%;
+  bottom: 2.6%;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(227, 234, 239, .6);
+}
 @media (max-width: 860px) {
   .phone { justify-self: start; width: 13rem; }
 }
