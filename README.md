@@ -15,7 +15,8 @@ und ohne installierte App erreichbar bleiben.
 
 | Datei | URL | Inhalt |
 |---|---|---|
-| `index.html` | `/` | Produktseite: Funktionen, Screenshots, Store-Badges, Hilfe |
+| `index.html` | `/` | Produktseite (Englisch): Funktionen, Screenshots, Store-Badges, Hilfe |
+| `de/index.html` | `/de/` | Produktseite (Deutsch), inhaltlich gleich |
 | `legal/index.html` | `/legal/` | Übersicht der Rechtstexte, verlinkt die drei Dokumente |
 | `privacy-policy.html` | `/privacy-policy.html` | Privacy Policy (Englisch) |
 | `datenschutzerklaerung.html` | `/datenschutzerklaerung.html` | Datenschutzerklärung (Deutsch) |
@@ -35,6 +36,7 @@ Tap2Card-Docs/
 │   ├── js/docs.js       # nur Theme-Umschalter und Jahreszahl
 │   └── img/             # App-Icon, Favicon, Store-Badges, Screenshots
 ├── index.html
+├── de/index.html
 ├── legal/index.html
 ├── privacy-policy.html
 ├── datenschutzerklaerung.html
@@ -60,8 +62,15 @@ Seiten änderst, spiegle sie dorthin, sonst laufen die beiden auseinander.
 - **Store-Links:** Play `com.tap2card`, App Store `id6760622313` (dieselben wie auf
   der Kartenseite `tap2card.markono.dev`). Das `apple-itunes-app`-Meta zeigt in
   Safari das App-Banner.
-- Sprache Englisch wie der Rest der Site. Aussagen über Funktionen nur, wenn der
-  Code sie trägt (z. B. sucht die Kartensuche in Name, Firma und E-Mail).
+- **Zwei Sprachen als getrennte Seiten**, wie bei der Datenschutzerklärung: `/` Englisch,
+  `/de/` Deutsch, verbunden über den EN/DE-Umschalter und `hreflang`. Ändert sich eine,
+  die andere nachziehen. Das Deutsch duzt und nimmt die Begriffe aus der App
+  (`values-de/strings.xml`: „Kontakte“, „Stil“, „Premium-Design“, „NFC-Tag“) und
+  kommt ohne ß aus, damit es in Deutschland und der Schweiz gleich gut passt.
+- Den deutschen App-Store-Badge gibt es im Repo noch nicht; beide Seiten zeigen den
+  englischen, wie die Kartenseite.
+- Aussagen über Funktionen nur, wenn der Code sie trägt (z. B. sucht die Kartensuche
+  in Name, Firma und E-Mail).
 
 ## Design-Familie
 

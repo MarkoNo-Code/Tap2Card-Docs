@@ -41,8 +41,9 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
 
 - [ ] **Social-Media-Links** in den Footer, sobald die Konten existieren
       (Plan: `Tap2Card/Marketing/SOCIAL_MEDIA.md`).
-- [ ] **Deutsche Fassung** der Produktseite — der Markt ist DACH, die Seite ist
-      bisher nur Englisch.
+- [ ] **Deutscher App-Store-Badge** — `/de/` zeigt noch den englischen. Offiziell
+      von Apples Marketing-Seite holen, unverändert einbinden (auch auf der
+      Kartenseite `Tap2Card/web/`).
 - [ ] **Screenshots erneuern**, sobald sich die Oberfläche sichtbar geändert hat
       (aktuell Stand 21.07.2026, vor Settings-Redesign und Premium-Designs).
 - [ ] **Terms of Service fehlen.** Ausgetrunken hat welche, Tap2Card nicht — bei

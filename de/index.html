@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tap2Card — Deine digitale Visitenkarte, geteilt mit einem Tipp</title>
+<meta name="description" content="Tap2Card ist deine digitale Visitenkarte. Teile sie, indem du zwei Handys aneinanderhältst, einen QR-Code zeigst, sie auf einen NFC-Tag schreibst oder einen Link schickst, und behalte jede Karte, die du bekommst, an einem Ort. Für iOS und Android.">
+<meta name="author" content="Marko Nonninger">
+<link rel="canonical" href="https://markono-code.github.io/Tap2Card-Docs/de/">
+<link rel="alternate" hreflang="en" href="https://markono-code.github.io/Tap2Card-Docs/">
+<link rel="alternate" hreflang="de" href="https://markono-code.github.io/Tap2Card-Docs/de/">
+<link rel="alternate" hreflang="x-default" href="https://markono-code.github.io/Tap2Card-Docs/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://markono-code.github.io/Tap2Card-Docs/de/">
+<meta property="og:title" content="Tap2Card — Deine digitale Visitenkarte, geteilt mit einem Tipp">
+<meta property="og:description" content="Teile deine Karte per Antippen, QR-Code, NFC-Tag oder Link. Behalte jede Karte, die du bekommst, an einem Ort. Für iOS und Android.">
+<meta property="og:image" content="https://markono-code.github.io/Tap2Card-Docs/assets/img/screens/card.jpg">
+
+<!-- Safari on iOS shows its own "Open / Get" banner for the app. -->
+<meta name="apple-itunes-app" content="app-id=6760622313">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101b21" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/docs.css">
+
+<!-- Applies a stored theme before first paint. docs.js does the same again and
+     owns the toggle; this exists only to prevent a flash of the wrong theme. -->
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("markono.theme");
+      if (t === "light" || t === "dark" || t === "auto") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) { /* private mode — the "auto" default in the markup stands */ }
+  })();
+</script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<!-- ============================================================ HEADER ==== -->
+<header class="site-header">
+  <div class="shell site-header__inner">
+
+    <a class="brand" href="./" aria-label="Tap2Card — Startseite">
+      <img class="brand__logo" src="../assets/img/tap2card-icon.svg" alt="" width="30" height="30">
+      <span>
+        <span class="brand__text">Tap2Card</span>
+        <span class="brand__sub">Digitale Visitenkarte</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Seitenbereiche">
+      <a class="site-nav__link" href="#teilen">Teilen</a>
+      <a class="site-nav__link" href="#so-gehts">So geht's</a>
+      <a class="site-nav__link" href="#funktionen">Funktionen</a>
+      <a class="site-nav__link" href="#hilfe">Hilfe</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Sprache">
+        <a class="lang-switch__btn" href="../" hreflang="en" lang="en">EN</a>
+        <a class="lang-switch__btn" href="./" hreflang="de" aria-current="true">DE</a>
+      </div>
+
+      <button type="button" class="icon-btn" id="themeToggle"
+              aria-label="Farbschema: automatisch" title="Farbschema: automatisch">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M18.9 5.1l-1.7 1.7M6.8 17.2l-1.7 1.7"/>
+        </svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.8A8.6 8.6 0 0 1 9.2 3.5a8.6 8.6 0 1 0 11.3 11.3z"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ========================================================== HERO ==== -->
+  <section class="doc-hero doc-hero--landing">
+    <div class="shell doc-hero__inner">
+      <div class="doc-hero__text">
+        <p class="kicker kicker--onDark">Digitale Visitenkarte</p>
+        <h1>Deine Visitenkarte. Geteilt mit einem Tipp.</h1>
+        <p class="doc-hero__lead">
+          Mit Tap2Card hast du deine Visitenkarte auf dem Handy. Halte zwei
+          Handys aneinander, zeig einen QR-Code oder schick einen Link, und dein
+          Gegenüber hat deine Kontaktdaten. Jede Karte, die du bekommst, landet
+          in deinen Kontakten und bleibt aktuell, wenn ihr Besitzer sie ändert.
+        </p>
+
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=com.tap2card&amp;hl=de" rel="noopener">
+            <img class="badge--play" src="../assets/img/badges/google-play-de.png" alt="Jetzt bei Google Play" width="150" height="58">
+          </a>
+          <a href="https://apps.apple.com/de/app/id6760622313" rel="noopener">
+            <img class="badge--apple" src="../assets/img/badges/app-store-en.svg" alt="Laden im App Store" width="120" height="40">
+          </a>
+        </div>
+
+        <div class="doc-meta">
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Für</span>
+            <span class="doc-meta__val">iOS &amp; Android</span>
+          </span>
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Preis</span>
+            <span class="doc-meta__val">Kostenlos, Premium-Designs optional</span>
+          </span>
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Sprachen</span>
+            <span class="doc-meta__val">Deutsch &amp; Englisch</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="phone">
+        <img src="../assets/img/screens/card.jpg" width="449" height="1000"
+             alt="Der Startbildschirm von Tap2Card: die Visitenkarte von Jon Doe, Test Engineer, mit Knöpfen zum Bearbeiten der Karte, zum Schreiben auf einen Tag, zum Scannen eines QR-Codes und zum Teilen per Antippen.">
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== SHARE ==== -->
+  <section class="section" id="teilen">
+    <div class="shell">
+      <p class="kicker">Teilen</p>
+      <h2 class="section__title">Vier Wege, deine Karte weiterzugeben</h2>
+      <p class="section__intro">
+        Such dir aus, was gerade passt: ein Händedruck, ein voller Tisch, ein
+        Messestand oder deine E-Mail-Signatur.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 8.5a6 6 0 0 1 0 7M9.5 6a10 10 0 0 1 0 12M13 3.5a14 14 0 0 1 0 17"/>
+          </svg>
+          <h3>Handys aneinanderhalten</h3>
+          <p>Halte zwei Handys aneinander, und ihr habt beide die Karte des anderen. Auf dem iPhone läuft der Austausch über Bluetooth, deshalb klappt es auch dort.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 20h2M20 14v2"/>
+          </svg>
+          <h3>QR-Code zeigen</h3>
+          <p>Wische über deine Karte, um ihren QR-Code zu zeigen. Ein ganzer Tisch kann denselben Code gleichzeitig scannen.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>
+          </svg>
+          <h3>NFC-Tag beschreiben</h3>
+          <p>Schreib deine Karte auf einen NFC-Sticker oder -Tag, für den Schreibtisch, den Badge oder den Messestand. Wer ihn antippt, bekommt deine Karte.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/>
+          </svg>
+          <h3>Keine App? Kein Problem</h3>
+          <p>Ohne Tap2Card öffnet der QR-Code oder der Tag deine Karte im Browser. Von dort lässt sie sich direkt in die Kontakte des Handys speichern.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== HOW ==== -->
+  <section class="section section--alt" id="so-gehts">
+    <div class="shell">
+      <p class="kicker">So geht's</p>
+      <h2 class="section__title">Einmal einrichten, immer teilen</h2>
+
+      <ol class="steps">
+        <li class="step">
+          <h3>Karte erstellen</h3>
+          <p>Name, Position, Firma, E-Mail und Telefon, mit deinem Foto und dem Logo deiner Firma.</p>
+        </li>
+        <li class="step">
+          <h3>Stil wählen</h3>
+          <p>Such dir ein Design aus, das zu dir passt. Alle, mit denen du teilst, sehen deine Karte in diesem Stil.</p>
+        </li>
+        <li class="step">
+          <h3>Teilen</h3>
+          <p>Handys aneinanderhalten, QR-Code zeigen oder deinen NFC-Tag antippen lassen.</p>
+        </li>
+        <li class="step">
+          <h3>Aktuell bleiben</h3>
+          <p>Neue Nummer oder neuer Job? Alle, die deine Karte haben, sehen die neue Fassung.</p>
+        </li>
+      </ol>
+
+      <div class="screens">
+        <figure class="screen">
+          <div class="phone">
+            <img src="../assets/img/screens/qr.jpg" width="449" height="1000" loading="lazy"
+                 alt="Die Rückseite der Karte mit einem QR-Code und dem Hinweis, ihn zum Verbinden zu scannen.">
+          </div>
+          <figcaption><strong>Vorder- und Rückseite</strong> Wische über deine Karte, um ihren QR-Code zu zeigen.</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone">
+            <img src="../assets/img/screens/contacts.jpg" width="449" height="1000" loading="lazy"
+                 alt="Die Kontakte: empfangene Karten nach Datum sortiert, jede in ihrer eigenen Farbe.">
+          </div>
+          <figcaption><strong>Alle Karten an einem Ort</strong> Jede Karte, die du bekommst, sortiert nach dem Tag, an dem ihr euch getroffen habt.</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone">
+            <img src="../assets/img/screens/card-open.jpg" width="449" height="1000" loading="lazy"
+                 alt="Eine empfangene Karte, geöffnet in den Kontakten, mit Knöpfen zum Löschen, für eine Notiz, zum Anrufen, zum Mailen und zum Speichern in den Kontakten des Handys.">
+          </div>
+          <figcaption><strong>Sofort nutzbar</strong> Anrufen, mailen, eine Notiz anlegen oder in deine Kontakte speichern.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== FEATURES ==== -->
+  <section class="section" id="funktionen">
+    <div class="shell">
+      <p class="kicker">Funktionen</p>
+      <h2 class="section__title">Alles, was eine Papierkarte nicht kann</h2>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Deine Karte</h3>
+          <ul>
+            <li><strong>Alle deine Angaben</strong> Name, Position, Firma, E-Mail und Telefon</li>
+            <li><strong>Foto und Logo</strong> Dein Gesicht und das Zeichen deiner Firma auf der Karte</li>
+            <li><strong>Immer aktuell</strong> Jederzeit bearbeiten, ohne Nachdruck</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Deine Kontakte</h3>
+          <ul>
+            <li><strong>Jede Karte, die du bekommst</strong> An einem Ort, nach Datum sortiert</li>
+            <li><strong>Suche</strong> Finde jemanden über Name, Firma oder E-Mail</li>
+            <li><strong>Notizen</strong> Halte fest, wo ihr euch getroffen habt und worüber ihr gesprochen habt</li>
+            <li><strong>In die Kontakte speichern</strong> Eine Karte mit einem Tipp ins Adressbuch des Handys übernehmen</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Designs</h3>
+          <ul>
+            <li><strong>Stile zur Auswahl</strong> Von schlicht und seriös bis kräftig und farbig</li>
+            <li><strong>Premium-Designs und -Farben</strong> Ein einmaliger Kauf, der dir erhalten bleibt</li>
+            <li><strong>Für alle sichtbar</strong> Alle, mit denen du teilst, sehen dein Design, ob sie es selbst besitzen oder nicht</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout__label">Was es kostet</span>
+        <p>
+          Tap2Card ist kostenlos: deine Karte, jeder Weg, sie zu teilen, und deine
+          Kontakte. Premium-Designs und -Farben sind optionale Einmalkäufe in der
+          App, die aktuellen Preise siehst du im Store.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== CTA ==== -->
+  <section class="section section--alt">
+    <div class="shell">
+      <div class="cta">
+        <p class="kicker">App laden</p>
+        <h2>Gib deine Karte weiter, nicht ein Stück Papier.</h2>
+        <p>Tap2Card gibt es kostenlos für iOS und Android.</p>
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=com.tap2card&amp;hl=de" rel="noopener">
+            <img class="badge--play" src="../assets/img/badges/google-play-de.png" alt="Jetzt bei Google Play" width="150" height="58">
+          </a>
+          <a href="https://apps.apple.com/de/app/id6760622313" rel="noopener">
+            <img class="badge--apple" src="../assets/img/badges/app-store-en.svg" alt="Laden im App Store" width="120" height="40">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== HELP ==== -->
+  <section class="section" id="hilfe">
+    <div class="shell">
+      <p class="kicker">Hilfe &amp; Kontakt</p>
+      <h2 class="section__title">Wir helfen dir weiter</h2>
+
+      <div class="info-grid">
+        <div class="info-tile">
+          <h3>Fragen und Support</h3>
+          <p>
+            Zur App, zu deinem Konto oder zu deinen Daten:
+            <a href="mailto:tap2card@markono.dev">tap2card@markono.dev</a>
+          </p>
+        </div>
+
+        <div class="info-tile">
+          <h3>Rechtliches</h3>
+          <p>
+            <a href="../datenschutzerklaerung.html">Datenschutzerklärung</a> ·
+            <a href="../privacy-policy.html" hreflang="en" lang="en">Privacy Policy</a> ·
+            <a href="../legal/">alle Dokumente</a>
+          </p>
+        </div>
+
+        <div class="info-tile">
+          <h3>Konto löschen</h3>
+          <p>
+            In den Einstellungen der App, oder per E-Mail, falls du keinen Zugang
+            mehr hast. <a href="../delete-account/">So funktioniert die Löschung</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================ FOOTER ==== -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__text">Tap2Card</span>
+      <span class="site-footer__tagline">Deine Visitenkarte, digital geteilt</span>
+    </div>
+
+    <nav class="site-footer__links" aria-label="Rechtliches">
+      <a href="../legal/">Rechtliches</a>
+      <a href="../datenschutzerklaerung.html">Datenschutzerklärung</a>
+      <a href="../privacy-policy.html" hreflang="en" lang="en">Privacy Policy</a>
+      <a href="../delete-account/">Konto löschen</a>
+      <a href="https://markono.dev/" rel="noopener">markono.dev</a>
+    </nav>
+
+    <div class="site-footer__meta">
+      <span>&copy; <span id="year">2026</span> Marko Nonninger. Alle Rechte vorbehalten.</span>
+      <span class="site-footer__built">Von Hand gebaut. Kein Tracking, keine Cookies.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/docs.js"></script>
+</body>
+</html>
