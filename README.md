@@ -1,9 +1,13 @@
 # Tap2Card — Dokumentation
 
-Öffentliche Rechts- und Datenschutzseiten für die Tap2Card-App, ausgeliefert über
-GitHub Pages: **https://markono-code.github.io/Tap2Card-Docs/**
+Produktseite und öffentliche Rechts- und Datenschutzseiten für die Tap2Card-App,
+ausgeliefert über GitHub Pages: **https://markono-code.github.io/Tap2Card-Docs/**
 
-Diese Seiten sind aus den Store-Einträgen verlinkt. Die Seite zur Kontolöschung
+Die Startseite ist seit dem 06.12.2026 die Produktseite (Ziel für Social-Media-Bios
+und Posts); die bisherige Dokumentübersicht liegt unter `/legal/`. Die URLs der
+Rechtstexte haben sich dabei **nicht** geändert.
+
+Die Rechtsseiten sind aus den Store-Einträgen verlinkt. Die Seite zur Kontolöschung
 ist Pflichtbestandteil für Google Play und den App Store — sie muss ohne Login
 und ohne installierte App erreichbar bleiben.
 
@@ -11,7 +15,8 @@ und ohne installierte App erreichbar bleiben.
 
 | Datei | URL | Inhalt |
 |---|---|---|
-| `index.html` | `/` | Übersicht, verlinkt die drei Dokumente |
+| `index.html` | `/` | Produktseite: Funktionen, Screenshots, Store-Badges, Hilfe |
+| `legal/index.html` | `/legal/` | Übersicht der Rechtstexte, verlinkt die drei Dokumente |
 | `privacy-policy.html` | `/privacy-policy.html` | Privacy Policy (Englisch) |
 | `datenschutzerklaerung.html` | `/datenschutzerklaerung.html` | Datenschutzerklärung (Deutsch) |
 | `delete-account/index.html` | `/delete-account/` | Kontolöschung, zweisprachig |
@@ -28,8 +33,9 @@ Tap2Card-Docs/
 ├── assets/
 │   ├── css/docs.css     # das gesamte Design, ein File
 │   ├── js/docs.js       # nur Theme-Umschalter und Jahreszahl
-│   └── img/             # App-Icon und Favicon
+│   └── img/             # App-Icon, Favicon, Store-Badges, Screenshots
 ├── index.html
+├── legal/index.html
 ├── privacy-policy.html
 ├── datenschutzerklaerung.html
 ├── delete-account/index.html
@@ -43,6 +49,19 @@ Laden das falsche Theme auf.
 
 `_deploy/` ist eine lokale Kopie zum Hochladen und steht in `.gitignore`. Wenn du
 Seiten änderst, spiegle sie dorthin, sonst laufen die beiden auseinander.
+
+## Produktseite
+
+- **Screenshots** in `assets/img/screens/` sind die Play-Store-Screenshots vom
+  21.07.2026 (`Tap2Card/Design/PlayStore-Presentation/`), als JPEG verkleinert
+  (449 × 1000). Wenn sich die Oberfläche ändert, dort neu aufnehmen und ersetzen.
+- **Store-Badges** in `assets/img/badges/` sind die offiziellen, unverändert — eine
+  Kopie derselben Dateien wie in `Tap2Card/web/assets/badges/`.
+- **Store-Links:** Play `com.tap2card`, App Store `id6760622313` (dieselben wie auf
+  der Kartenseite `tap2card.markono.dev`). Das `apple-itunes-app`-Meta zeigt in
+  Safari das App-Banner.
+- Sprache Englisch wie der Rest der Site. Aussagen über Funktionen nur, wenn der
+  Code sie trägt (z. B. sucht die Kartensuche in Name, Firma und E-Mail).
 
 ## Design-Familie
 

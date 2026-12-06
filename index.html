@@ -4,15 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Tap2Card — Legal &amp; Privacy</title>
-<meta name="description" content="Privacy policy, Datenschutzerklärung and account deletion for Tap2Card, the digital business card app for iOS and Android.">
+<title>Tap2Card — Your digital business card, shared with a tap</title>
+<meta name="description" content="Tap2Card is your digital business card. Share it by tapping phones, showing a QR code, writing it to an NFC tag or sending a link, and keep every card you receive in one wallet. For iOS and Android.">
 <meta name="author" content="Marko Nonninger">
 <link rel="canonical" href="https://markono-code.github.io/Tap2Card-Docs/">
 
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://markono-code.github.io/Tap2Card-Docs/">
-<meta property="og:title" content="Tap2Card — Legal &amp; Privacy">
-<meta property="og:description" content="Privacy policy, Datenschutzerklärung and account deletion for Tap2Card.">
+<meta property="og:title" content="Tap2Card — Your digital business card, shared with a tap">
+<meta property="og:description" content="Share your card by tap, QR code, NFC tag or link. Keep every card you receive in one wallet. For iOS and Android.">
+<meta property="og:image" content="https://markono-code.github.io/Tap2Card-Docs/assets/img/screens/card.jpg">
+
+<!-- Safari on iOS shows its own "Open / Get" banner for the app. -->
+<meta name="apple-itunes-app" content="app-id=6760622313">
 
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101b21" media="(prefers-color-scheme: dark)">
@@ -42,13 +47,20 @@
 <header class="site-header">
   <div class="shell site-header__inner">
 
-    <a class="brand" href="./" aria-label="Tap2Card documentation — home">
+    <a class="brand" href="./" aria-label="Tap2Card — home">
       <img class="brand__logo" src="assets/img/tap2card-icon.svg" alt="" width="30" height="30">
       <span>
         <span class="brand__text">Tap2Card</span>
-        <span class="brand__sub">Legal &amp; Privacy</span>
+        <span class="brand__sub">Digital business card</span>
       </span>
     </a>
+
+    <nav class="site-nav" aria-label="Page sections">
+      <a class="site-nav__link" href="#share">Sharing</a>
+      <a class="site-nav__link" href="#how">How it works</a>
+      <a class="site-nav__link" href="#features">Features</a>
+      <a class="site-nav__link" href="#help">Help</a>
+    </nav>
 
     <div class="header-tools">
       <button type="button" class="icon-btn" id="themeToggle"
@@ -69,123 +81,242 @@
 <main id="main">
 
   <!-- ========================================================== HERO ==== -->
-  <section class="doc-hero">
+  <section class="doc-hero doc-hero--landing">
     <div class="shell doc-hero__inner">
-      <p class="kicker kicker--onDark">Documentation</p>
-      <h1>Legal &amp; Privacy</h1>
-      <p class="doc-hero__lead">
-        Everything Tap2Card is required to tell you, and a few things it isn't:
-        what the app stores, which permissions it asks for and why, and how to
-        delete your account and all of its data.
-      </p>
+      <div class="doc-hero__text">
+        <p class="kicker kicker--onDark">Digital business card</p>
+        <h1>Your business card. Shared with a tap.</h1>
+        <p class="doc-hero__lead">
+          Tap2Card puts your business card on your phone. Hold two phones
+          together, show a QR code or hand over a link, and the other person
+          has your details. Every card you receive lands in one wallet, and
+          stays up to date when its owner changes it.
+        </p>
 
-      <div class="doc-meta">
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">App</span>
-          <span class="doc-meta__val">Tap2Card</span>
-        </span>
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">Platforms</span>
-          <span class="doc-meta__val">iOS &amp; Android</span>
-        </span>
-        <span class="doc-meta__item">
-          <span class="doc-meta__key">Contact</span>
-          <span class="doc-meta__val"><a href="mailto:tap2card@markono.dev">tap2card@markono.dev</a></span>
-        </span>
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=com.tap2card" rel="noopener">
+            <img class="badge--play" src="assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="194" height="58">
+          </a>
+          <a href="https://apps.apple.com/app/id6760622313" rel="noopener">
+            <img class="badge--apple" src="assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40">
+          </a>
+        </div>
+
+        <div class="doc-meta">
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">For</span>
+            <span class="doc-meta__val">iOS &amp; Android</span>
+          </span>
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Price</span>
+            <span class="doc-meta__val">Free, premium designs optional</span>
+          </span>
+          <span class="doc-meta__item">
+            <span class="doc-meta__key">Languages</span>
+            <span class="doc-meta__val">English &amp; German</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="phone">
+        <img src="assets/img/screens/card.jpg" width="449" height="1000"
+             alt="The Tap2Card home screen: a business card for Jon Doe, Test Engineer, with buttons to edit the card, write it to a tag, scan a QR code and tap to share.">
       </div>
     </div>
   </section>
 
-  <!-- ===================================================== DOCUMENTS ==== -->
-  <section class="section">
+  <!-- ======================================================== SHARE ==== -->
+  <section class="section" id="share">
     <div class="shell">
-      <p class="kicker">Documents</p>
-      <h2 style="font-size: clamp(1.4rem, 3vw, 1.9rem);">Choose a document</h2>
-      <p style="color: var(--muted); max-width: 40rem; margin-top: .6rem;">
-        The privacy policy exists in English and German. Both say the same thing —
-        pick whichever you read more comfortably.
-        <span lang="de">Die Datenschutzerklärung gibt es auf Deutsch und Englisch.</span>
+      <p class="kicker">Sharing</p>
+      <h2 class="section__title">Four ways to hand it over</h2>
+      <p class="section__intro">
+        Pick whatever fits the moment: a handshake, a crowded table, a booth at a
+        fair, or an email signature.
       </p>
-
-      <div class="doc-cards">
-
-        <a class="doc-card" href="privacy-policy.html" hreflang="en">
-          <span class="doc-card__lang">English</span>
-          <h3 class="doc-card__title">Privacy Policy</h3>
-          <p class="doc-card__text">
-            What data the app collects, how it is used and stored, which
-            permissions it needs, and the rights you have over it.
-          </p>
-          <span class="doc-card__go">
-            Read the policy
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
-        <a class="doc-card" href="datenschutzerklaerung.html" hreflang="de" lang="de">
-          <span class="doc-card__lang">Deutsch</span>
-          <h3 class="doc-card__title">Datenschutzerklärung</h3>
-          <p class="doc-card__text">
-            Welche Daten die App erhebt, wie sie verwendet und gespeichert
-            werden, welche Berechtigungen sie braucht und welche Rechte Sie haben.
-          </p>
-          <span class="doc-card__go">
-            Erklärung lesen
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
-        <a class="doc-card" href="delete-account/">
-          <span class="doc-card__lang">DE &amp; EN</span>
-          <h3 class="doc-card__title">Delete your account</h3>
-          <p class="doc-card__text">
-            How to remove your account and every piece of data attached to it —
-            in the app, or by email if you no longer have access.
-          </p>
-          <span class="doc-card__go">
-            How deletion works
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5"/>
-            </svg>
-          </span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================= SUPPORT ==== -->
-  <section class="section section--alt">
-    <div class="shell">
-      <p class="kicker">Support</p>
-      <h2 style="font-size: clamp(1.4rem, 3vw, 1.9rem);">Questions about your data</h2>
 
       <div class="info-grid">
         <div class="info-tile">
-          <h3>Write to us</h3>
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 8.5a6 6 0 0 1 0 7M9.5 6a10 10 0 0 1 0 12M13 3.5a14 14 0 0 1 0 17"/>
+          </svg>
+          <h3>Tap phones</h3>
+          <p>Hold two phones together and you both have each other's card. On iPhone the exchange runs over Bluetooth, so it works there too.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2.5v2.5H14zM17.5 17.5H20V20h-2.5zM14 20h2M20 14v2"/>
+          </svg>
+          <h3>Show a QR code</h3>
+          <p>Swipe your card over to show its QR code. A whole table can scan the same code at once.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>
+          </svg>
+          <h3>Write an NFC tag</h3>
+          <p>Put your card on an NFC sticker or tag, on your desk, your badge or your stand. Anyone who taps it gets your card.</p>
+        </div>
+
+        <div class="info-tile">
+          <svg class="icon info-tile__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/>
+          </svg>
+          <h3>No app? No problem</h3>
+          <p>Without Tap2Card the QR code or tag opens your card in the browser, where it can be saved straight to the phone's contacts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== HOW ==== -->
+  <section class="section section--alt" id="how">
+    <div class="shell">
+      <p class="kicker">How it works</p>
+      <h2 class="section__title">Set up once, share for good</h2>
+
+      <ol class="steps">
+        <li class="step">
+          <h3>Create your card</h3>
+          <p>Name, job title, company, email and phone, with your photo and your company logo.</p>
+        </li>
+        <li class="step">
+          <h3>Pick a style</h3>
+          <p>Choose a design that suits you. Everyone you share with sees your card in that style.</p>
+        </li>
+        <li class="step">
+          <h3>Share it</h3>
+          <p>Tap phones, show the QR code, or let people tap your NFC tag.</p>
+        </li>
+        <li class="step">
+          <h3>Stay current</h3>
+          <p>Change your number or your job, and everyone who has your card sees the new one.</p>
+        </li>
+      </ol>
+
+      <div class="screens">
+        <figure class="screen">
+          <div class="phone">
+            <img src="assets/img/screens/qr.jpg" width="449" height="1000" loading="lazy"
+                 alt="The back of the card, showing a QR code with the label Scan to connect.">
+          </div>
+          <figcaption><strong>Front and back</strong> Swipe your card to show its QR code.</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone">
+            <img src="assets/img/screens/contacts.jpg" width="449" height="1000" loading="lazy"
+                 alt="The contacts wallet: received cards listed by date, each in its own colour.">
+          </div>
+          <figcaption><strong>One wallet</strong> Every card you receive, sorted by when you met.</figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="phone">
+            <img src="assets/img/screens/card-open.jpg" width="449" height="1000" loading="lazy"
+                 alt="A received card opened in the wallet, with buttons to delete it, add a note, call, email and save it to contacts.">
+          </div>
+          <figcaption><strong>Ready to use</strong> Call, email, add a note, or save to your contacts.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== FEATURES ==== -->
+  <section class="section" id="features">
+    <div class="shell">
+      <p class="kicker">Features</p>
+      <h2 class="section__title">Everything a paper card can't do</h2>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Your card</h3>
+          <ul>
+            <li><strong>All your details</strong> Name, title, company, email and phone</li>
+            <li><strong>Photo and logo</strong> Your face and your company's mark on the card</li>
+            <li><strong>Always current</strong> Edit it any time, no reprint needed</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Your wallet</h3>
+          <ul>
+            <li><strong>Every card you receive</strong> In one place, sorted by date</li>
+            <li><strong>Search</strong> Find someone by name, company or email</li>
+            <li><strong>Notes</strong> Remember where you met and what you talked about</li>
+            <li><strong>Save to contacts</strong> Move a card into your phone's address book in one tap</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h3>Designs</h3>
+          <ul>
+            <li><strong>Styles to choose from</strong> From clean and corporate to bold and colourful</li>
+            <li><strong>Premium designs and colours</strong> A one-time purchase that stays yours</li>
+            <li><strong>Seen by everyone</strong> The people you share with see your design, whether or not they own it</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout__label">What it costs</span>
+        <p>
+          Tap2Card is free: your card, every way of sharing it, and the wallet.
+          Premium designs and colours are optional one-time purchases in the app,
+          with the current prices shown in the store.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== CTA ==== -->
+  <section class="section section--alt">
+    <div class="shell">
+      <div class="cta">
+        <p class="kicker">Get the app</p>
+        <h2>Hand over your card, not a piece of paper.</h2>
+        <p>Tap2Card is free on iOS and Android.</p>
+        <div class="store-links">
+          <a href="https://play.google.com/store/apps/details?id=com.tap2card" rel="noopener">
+            <img class="badge--play" src="assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="194" height="58">
+          </a>
+          <a href="https://apps.apple.com/app/id6760622313" rel="noopener">
+            <img class="badge--apple" src="assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== HELP ==== -->
+  <section class="section" id="help">
+    <div class="shell">
+      <p class="kicker">Help &amp; contact</p>
+      <h2 class="section__title">We're here to help</h2>
+
+      <div class="info-grid">
+        <div class="info-tile">
+          <h3>Questions and support</h3>
           <p>
-            Questions about this documentation, your data, or a deletion request:
+            About the app, your account or your data:
             <a href="mailto:tap2card@markono.dev">tap2card@markono.dev</a>
           </p>
         </div>
 
         <div class="info-tile">
-          <h3>Deletion requests</h3>
+          <h3>Legal</h3>
           <p>
-            Please send them from the email address your account is registered
-            with, so it can be identified without further questions.
+            <a href="privacy-policy.html">Privacy Policy</a> ·
+            <a href="datenschutzerklaerung.html" hreflang="de" lang="de">Datenschutzerklärung</a> ·
+            <a href="legal/">all documents</a>
           </p>
         </div>
 
         <div class="info-tile">
-          <h3>About the developer</h3>
+          <h3>Delete your account</h3>
           <p>
-            Tap2Card is built and maintained by Marko Nonninger —
-            <a href="https://markono.dev/" rel="noopener">markono.dev</a>
+            In the app's settings, or by email if you no longer have access.
+            <a href="delete-account/">How deletion works</a>
           </p>
         </div>
       </div>
@@ -202,7 +333,8 @@
       <span class="site-footer__tagline">Share your business card digitally</span>
     </div>
 
-    <nav class="site-footer__links" aria-label="Documents">
+    <nav class="site-footer__links" aria-label="Legal">
+      <a href="legal/">Legal</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="datenschutzerklaerung.html" lang="de">Datenschutzerklärung</a>
       <a href="delete-account/">Delete account</a>

@@ -37,7 +37,18 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
       geprüft — die sechs In-App-Käufe (Kartendesigns) tauchen im Text
       beispielsweise nirgends auf.
 
-## 4. Aufräumen, wenn Zeit ist
+## 4. Produktseite (seit 06.12.2026)
+
+- [ ] **Social-Media-Links** in den Footer, sobald die Konten existieren
+      (Plan: `Tap2Card/Marketing/SOCIAL_MEDIA.md`).
+- [ ] **Deutsche Fassung** der Produktseite — der Markt ist DACH, die Seite ist
+      bisher nur Englisch.
+- [ ] **Screenshots erneuern**, sobald sich die Oberfläche sichtbar geändert hat
+      (aktuell Stand 21.07.2026, vor Settings-Redesign und Premium-Designs).
+- [ ] **Terms of Service fehlen.** Ausgetrunken hat welche, Tap2Card nicht — bei
+      bezahlten Designs sinnvoll.
+
+## 5. Aufräumen, wenn Zeit ist
 
 - [ ] `_deploy/` ist eine gitignorierte Kopie zum Hochladen und aktuell synchron.
       Da GitHub Pages ohnehin aus dem Repo baut: prüfen, ob der Ordner überhaupt
