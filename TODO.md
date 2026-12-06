@@ -37,14 +37,27 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
       geprüft — die sechs In-App-Käufe (Kartendesigns) tauchen im Text
       beispielsweise nirgends auf.
 
+## 3b. Nutzungsbedingungen (seit 06.12.2026)
+
+- [ ] **Juristisch nicht geprüft**, wie die Datenschutztexte. Bilden ab, was der
+      Code tut (Käufe am Konto, Rücknahme bei Store-Erstattung, Löschung mit
+      30 Tagen Frist, 30 Tage Link-Sichtbarkeit, Tags unbefristet).
+- [ ] **Mindestalter 16** ist eine Festlegung, keine Vorgabe aus dem Code — die
+      App prüft kein Alter. Datenschutzerklärung nennt bisher keins; nachziehen.
+- [ ] **In-App-Links:** weder Android noch iOS verlinken die Bedingungen (wie bei
+      der Datenschutzerklärung, §1). Apple verlangt für eigene Bedingungen einen
+      Link in der App-Beschreibung oder als EULA in App Store Connect; ohne gilt
+      Apples Standard-EULA.
+- Bewusst **kein Schiedsgerichtsvorbehalt** (anders als Ausgetrunken): gegenüber
+  Verbrauchern in CH/EU kaum durchsetzbar. Gerichtsstand Winterthur plus
+  Verbrauchergerichtsstand.
+
 ## 4. Produktseite (seit 06.12.2026)
 
 - [ ] **Social-Media-Links** in den Footer, sobald die Konten existieren
       (Plan: `Tap2Card/Marketing/SOCIAL_MEDIA.md`).
 - [ ] **Screenshots erneuern**, sobald sich die Oberfläche sichtbar geändert hat
       (aktuell Stand 21.07.2026, vor Settings-Redesign und Premium-Designs).
-- [ ] **Terms of Service fehlen.** Ausgetrunken hat welche, Tap2Card nicht — bei
-      bezahlten Designs sinnvoll.
 
 ## 5. Aufräumen, wenn Zeit ist
 

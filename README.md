@@ -17,9 +17,11 @@ und ohne installierte App erreichbar bleiben.
 |---|---|---|
 | `index.html` | `/` | Produktseite (Englisch): Funktionen, Screenshots, Store-Badges, Hilfe |
 | `de/index.html` | `/de/` | Produktseite (Deutsch), inhaltlich gleich |
-| `legal/index.html` | `/legal/` | Übersicht der Rechtstexte, verlinkt die drei Dokumente |
+| `legal/index.html` | `/legal/` | Übersicht der Rechtstexte, verlinkt alle Dokumente |
 | `privacy-policy.html` | `/privacy-policy.html` | Privacy Policy (Englisch) |
 | `datenschutzerklaerung.html` | `/datenschutzerklaerung.html` | Datenschutzerklärung (Deutsch) |
+| `terms-of-service.html` | `/terms-of-service.html` | Terms of Service (Englisch) |
+| `nutzungsbedingungen.html` | `/nutzungsbedingungen.html` | Nutzungsbedingungen (Deutsch) |
 | `delete-account/index.html` | `/delete-account/` | Kontolöschung, zweisprachig |
 
 Die beiden Sprachfassungen der Datenschutzerklärung sind **getrennte Seiten**,
@@ -40,6 +42,8 @@ Tap2Card-Docs/
 ├── legal/index.html
 ├── privacy-policy.html
 ├── datenschutzerklaerung.html
+├── terms-of-service.html
+├── nutzungsbedingungen.html
 ├── delete-account/index.html
 └── _deploy/             # lokale Kopie, gitignored
 ```
