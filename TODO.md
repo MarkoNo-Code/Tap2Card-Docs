@@ -41,8 +41,8 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
 - [ ] **Juristisch nicht geprüft**, wie die Datenschutztexte. Bilden ab, was der
       Code tut (Käufe am Konto, Rücknahme bei Store-Erstattung, Löschung mit
       30 Tagen Frist, 30 Tage Link-Sichtbarkeit, Tags unbefristet).
-- [ ] **Mindestalter 16** ist eine Festlegung, keine Vorgabe aus dem Code — die
-      App prüft kein Alter. Datenschutzerklärung nennt bisher keins; nachziehen.
+- [x] **Mindestalter 16** ist eine Festlegung, keine Vorgabe aus dem Code — die
+      App prüft kein Alter. Seit 06.12.2026 auch in der Datenschutzerklärung (§08, EN/DE).
 - In-App-Links: siehe §1.
 - Bewusst **kein Schiedsgerichtsvorbehalt** (anders als Ausgetrunken): gegenüber
   Verbrauchern in CH/EU kaum durchsetzbar. Gerichtsstand Winterthur plus
