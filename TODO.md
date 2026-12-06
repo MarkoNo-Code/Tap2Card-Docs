@@ -10,10 +10,10 @@ diese Datei werden per `_config.yml` nicht mit ausgeliefert.
 
 ## 1. Beim nächsten App-Release
 
-- [ ] **Datenschutz-Link in der App fehlt** — weder Android noch iOS verlinken die
-      Datenschutzerklärung. Apple 5.1.1(i) und Google Play verlangen ihn auch
-      *in* der App, nicht nur im Store-Eintrag. Das Review hat es bisher nicht
-      bemängelt, das kann sich bei jedem Update ändern.
+- [ ] **In-App-Links ausliefern.** Seit 06.12.2026 auf `main` (`15b2c3e`): Anmeldebildschirm
+      („Mit dem Fortfahren stimmst du den Nutzungsbedingungen zu …“) und Einstellungen → Über
+      die App, beide Plattformen, Sprache nach Gerät. Kommt mit dem nächsten Release; bis dahin
+      fehlt der Datenschutz-Link in der App, den beide Stores verlangen.
 
 ## 2. Store-Material
 
@@ -44,10 +44,7 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
       30 Tagen Frist, 30 Tage Link-Sichtbarkeit, Tags unbefristet).
 - [ ] **Mindestalter 16** ist eine Festlegung, keine Vorgabe aus dem Code — die
       App prüft kein Alter. Datenschutzerklärung nennt bisher keins; nachziehen.
-- [ ] **In-App-Links:** weder Android noch iOS verlinken die Bedingungen (wie bei
-      der Datenschutzerklärung, §1). Apple verlangt für eigene Bedingungen einen
-      Link in der App-Beschreibung oder als EULA in App Store Connect; ohne gilt
-      Apples Standard-EULA.
+- In-App-Links: siehe §1.
 - Bewusst **kein Schiedsgerichtsvorbehalt** (anders als Ausgetrunken): gegenüber
   Verbrauchern in CH/EU kaum durchsetzbar. Gerichtsstand Winterthur plus
   Verbrauchergerichtsstand.
