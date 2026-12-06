@@ -95,7 +95,7 @@
       <div class="doc-meta">
         <span class="doc-meta__item">
           <span class="doc-meta__key">Stand</span>
-          <span class="doc-meta__val"><time datetime="2026-11-14">14. November 2026</time></span>
+          <span class="doc-meta__val"><time datetime="2026-12-06">6. Dezember 2026</time></span>
         </span>
         <span class="doc-meta__item">
           <span class="doc-meta__key">Gilt für</span>
@@ -139,9 +139,11 @@
       <div class="callout">
         <span class="callout__label">Kurzzusammenfassung</span>
         <p>
-          Die Tap2Card App sammelt nur die Daten, die Sie bewusst eingeben
-          (Visitenkarten-Informationen, Profilbilder). Wir verkaufen keine Daten
-          und teilen sie nicht ohne Ihre Zustimmung.
+          Tap2Card speichert, was Sie auf Ihre Karte schreiben, die Karten, die
+          Sie erhalten, Ihre Notizen dazu und welche Designs Sie gekauft haben.
+          Release-Versionen senden zudem anonyme Absturzberichte, damit wir
+          Abstürze beheben können. Wir verkaufen keine Daten, zeigen keine
+          Werbung und verfolgen Sie nicht.
         </p>
       </div>
 
@@ -165,15 +167,45 @@
 
       <h3>Von Ihnen eingegebene Daten</h3>
       <ul>
-        <li><strong>Visitenkarten-Informationen:</strong> Name, Berufsbezeichnung, Unternehmen, E-Mail-Adresse, Telefonnummer, Website, Adresse</li>
-        <li><strong>Profilbilder:</strong> Fotos für Ihre digitale Visitenkarte</li>
-        <li><strong>Empfangene Visitenkarten:</strong> Kontaktdaten von anderen Nutzern, die per NFC, QR-Code oder Link geteilt wurden</li>
+        <li><strong>Visitenkarten-Informationen:</strong> Name, Berufsbezeichnung, Unternehmen, E-Mail-Adresse, Telefonnummer</li>
+        <li><strong>Bilder:</strong> Ihr Profilbild und Ihr Firmenlogo</li>
+        <li><strong>Kartendesign:</strong> Das Design und die Farbe, die Sie für Ihre Karte wählen</li>
+        <li><strong>Empfangene Visitenkarten:</strong> Die Karten, die andere Nutzer per NFC, QR-Code oder Link mit Ihnen teilen (deren Name, Berufsbezeichnung, Unternehmen, E-Mail-Adresse, Telefonnummer, Profilbild und Kartendesign), zusammen mit einem Eintrag, dass Ihre beiden Konten verbunden sind</li>
+        <li><strong>Private Notizen:</strong> Notizen, die Sie zu einer empfangenen Karte anlegen. Nur Sie können sie lesen; die Person, der die Karte gehört, sieht sie nie.</li>
+        <li><strong>Feedback:</strong> Wenn Sie aus der App Feedback senden, speichern wir den Nachrichtentext zusammen mit der App-Version und der Plattform (Android oder iOS). Feedback ist anonym: Es enthält keine Benutzerkennung und lässt sich Ihrem Konto nicht zuordnen. Bitte schreiben Sie keine personenbezogenen Daten hinein.</li>
       </ul>
 
-      <h3>Technische Daten</h3>
+      <h3>Käufe</h3>
       <ul>
-        <li><strong>Kontoinformationen:</strong> E-Mail-Adresse zur Authentifizierung. Die Anmeldung ist per E-Mail und Passwort, mit &bdquo;Mit Apple anmelden&ldquo; oder mit einem Google-Konto möglich.</li>
-        <li><strong>Geräteinformationen:</strong> Betriebssystem-Version (Android oder iOS), App-Version</li>
+        <li><strong>Gekaufte Designs und Farben:</strong> Wenn Sie ein Kartendesign oder eine Farbe kaufen, vermerken wir an Ihrem Konto, welchen Artikel Sie besitzen, damit er auf jedem Gerät verfügbar ist, auf dem Sie sich anmelden.</li>
+        <li><strong>Kaufnachweis:</strong> Dazu speichern wir die Referenz des Stores zum Kauf (ein Google-Play-Kauftoken oder eine App-Store-Transaktion), damit der Kauf bei Google oder Apple geprüft und bei einer Erstattung wieder entfernt werden kann.</li>
+        <li><strong>Zahlung:</strong> Die Zahlung wickeln ausschliesslich Google Play bzw. der Apple App Store ab. Wir erhalten und speichern weder Kartennummern noch Bankverbindungen oder andere Zahlungsdaten.</li>
+      </ul>
+
+      <h3>Absturzberichte</h3>
+      <p>
+        Release-Versionen der App nutzen <strong>Firebase Crashlytics</strong>,
+        einen Dienst von Google, um Abstürze zu melden. Stürzt die App ab, wird
+        beim nächsten Öffnen ein Bericht gesendet. Er enthält:
+      </p>
+      <ul>
+        <li>Den Stacktrace des Absturzes und den Zustand der App in diesem Moment</li>
+        <li>Geräteinformationen wie Modell, Betriebssystem-Version, App-Version, freien Arbeits- und Speicherplatz sowie die Bildschirmausrichtung</li>
+        <li>Eine Crashlytics-Installations-ID und eine Firebase-Installations-ID: zufällige Kennungen für diese Installation der App, nicht für Sie</li>
+      </ul>
+      <p>
+        Absturzberichte enthalten keine Benutzerkennung, keine Kartendaten,
+        keine benutzerdefinierten Daten und keine Protokolle und lassen sich
+        Ihrem Konto nicht zuordnen. Google bewahrt sie 90 Tage auf. Wir stützen
+        uns auf unser berechtigtes Interesse an einer funktionierenden, stabilen
+        App. Entwicklungsversionen senden keine Absturzberichte.
+      </p>
+
+      <h3>Konto- und technische Daten</h3>
+      <ul>
+        <li><strong>Kontoinformationen:</strong> Ihre E-Mail-Adresse zur Anmeldung. Die Anmeldung ist per E-Mail und Passwort, mit &bdquo;Mit Apple anmelden&ldquo; oder mit Ihrem Google-Konto möglich. Nutzen Sie Apple oder Google, bestätigt dieser Anbieter Ihre Identität und übermittelt uns Ihre E-Mail-Adresse; Ihr Apple- oder Google-Passwort sehen wir nie.</li>
+        <li><strong>&bdquo;Mit Apple anmelden&ldquo;:</strong> Melden Sie sich mit Apple an, speichern wir ein Token von Apple, damit die Verknüpfung bei der Löschung Ihres Kontos bei Apple widerrufen werden kann.</li>
+        <li><strong>Geräteinformationen:</strong> App-Version und Plattform (Android oder iOS), übermittelt mit Feedback und, wie oben beschrieben, mit Absturzberichten</li>
       </ul>
 
       <h2 id="berechtigungen"><span class="legal__num">03</span>App-Berechtigungen</h2>
@@ -222,25 +254,35 @@
         <li><strong>App-Funktionalität:</strong> Zur Erstellung, Speicherung und Weitergabe Ihrer digitalen Visitenkarte</li>
         <li><strong>Kontaktverwaltung:</strong> Speicherung empfangener Visitenkarten in Ihrer persönlichen Kontaktliste</li>
         <li><strong>Teilen:</strong> Bereitstellung Ihrer Visitenkarte über NFC, QR-Code oder teilbare Links</li>
-        <li><strong>Support:</strong> Behebung von technischen Problemen</li>
+        <li><strong>Käufe:</strong> Freischalten der gekauften Designs und Farben und deren Zuordnung zu Ihrem Konto</li>
+        <li><strong>Stabilität:</strong> Finden und Beheben von Abstürzen anhand von Absturzberichten</li>
+        <li><strong>Support und Verbesserung:</strong> Behebung von technischen Problemen und Auswertung Ihres Feedbacks</li>
       </ul>
 
       <h2 id="weitergabe"><span class="legal__num">05</span>Datenweitergabe</h2>
       <p><strong>Wir verkaufen Ihre Daten nicht!</strong></p>
       <p>Ihre Daten werden nur in folgenden Fällen geteilt:</p>
       <ul>
-        <li><strong>Visitenkarten-Austausch:</strong> Wenn Sie Ihre Visitenkarte bewusst mit anderen Nutzern teilen (per NFC, QR-Code oder Link)</li>
-        <li><strong>Technische Dienstleister:</strong> Nur zur App-Bereitstellung (Supabase für Backend-Services und Datenspeicherung)</li>
+        <li><strong>Visitenkarten-Austausch:</strong> Wenn Sie Ihre Visitenkarte bewusst mit anderen Nutzern teilen (per NFC, QR-Code oder Link). Ein geteilter Link öffnet eine Webseite mit Ihrer Karte, die jeder, der den Link hat, 30 Tage lang ansehen kann; ein auf einen NFC-Tag geschriebener Link läuft nicht ab.</li>
+        <li>
+          <strong>Technische Dienstleister:</strong> Nur zur App-Bereitstellung:
+          <ul>
+            <li><strong>Supabase</strong> &mdash; Backend-Services und Datenspeicherung (Konto, Karten, Notizen, Käufe, Feedback)</li>
+            <li><strong>Google</strong> &mdash; Absturzberichte (Firebase Crashlytics), Käufe über Google Play Billing und die Anmeldung mit Google</li>
+            <li><strong>Apple</strong> &mdash; Käufe über den App Store und &bdquo;Mit Apple anmelden&ldquo;</li>
+          </ul>
+        </li>
         <li><strong>Rechtliche Anforderungen:</strong> Wenn gesetzlich vorgeschrieben</li>
       </ul>
 
       <div class="panel">
         <span class="panel__label">Hinweis zur Übermittlung</span>
         <p>
-          Unser Dienstleister kann Daten ausserhalb der Schweiz, des EWR, des
-          Vereinigten Königreichs und Südafrikas verarbeiten, auch in den
-          Vereinigten Staaten. Die Übermittlung erfolgt auf Grundlage der
-          Auftragsverarbeitungsbedingungen des Anbieters. Für Nutzer in
+          Unsere Dienstleister (Supabase, Google und Apple) können Daten
+          ausserhalb der Schweiz, des EWR, des Vereinigten Königreichs und
+          Südafrikas verarbeiten, auch in den Vereinigten Staaten. Die
+          Übermittlung erfolgt auf Grundlage der Datenverarbeitungsbedingungen
+          des jeweiligen Anbieters. Für Nutzer in
           Südafrika findet sie statt, weil sie nötig ist, um den von Ihnen
           gewünschten Dienst zu erbringen, und unter Anbieterbedingungen, die
           einen dem POPIA vergleichbaren Schutz bieten (Abschnitt 72 POPIA).
@@ -325,7 +367,7 @@
       <ul>
         <li><strong>Direkt in der App (empfohlen):</strong> Gehen Sie zu <strong>Einstellungen &rarr; Konto löschen</strong> und bestätigen Sie</li>
         <li><strong>Per E-Mail-Anfrage:</strong> Falls Sie keinen Zugriff mehr auf die App haben, kontaktieren Sie uns über die unten genannten Kanäle</li>
-        <li><strong>30 Tage Widerrufsfrist:</strong> Ihr Konto wird zur Löschung vorgemerkt und Sie werden abgemeldet. Innerhalb von 30 Tagen können Sie die Löschung abbrechen, indem Sie sich einfach wieder anmelden; danach wird es endgültig gelöscht</li>
+        <li><strong>30 Tage Widerrufsfrist:</strong> Die Löschung ist zunächst eine vorgemerkte Löschung. Ihr Konto wird zur Löschung vorgemerkt und Sie werden abgemeldet; Ihre Daten bleiben 30 Tage gespeichert, und Sie können die Löschung abbrechen, indem Sie sich einfach wieder anmelden. Nach 30 Tagen wird es endgültig gelöscht</li>
         <li><strong>&bdquo;Mit Apple anmelden&ldquo;:</strong> Haben Sie sich mit Apple angemeldet, wird diese Verknüpfung bei der endgültigen Löschung in Ihrem Namen bei Apple widerrufen</li>
       </ul>
       <p>Weitere Details finden Sie auf unserer <a href="delete-account/">Seite zur Kontolöschung</a>.</p>
@@ -334,14 +376,22 @@
       <ul>
         <li>Ihr Benutzerkonto und Anmeldedaten</li>
         <li>Ihre erstellte Visitenkarte und alle zugehörigen Informationen</li>
-        <li>Hochgeladene Profilbilder</li>
-        <li>Empfangene Visitenkarten in Ihrer Kontaktliste</li>
+        <li>Hochgeladene Profilbilder und Firmenlogos</li>
+        <li>Empfangene Visitenkarten in Ihrer Kontaktliste und Ihre privaten Notizen dazu</li>
+        <li>Der Vermerk über Ihre gekauften Designs und Farben</li>
         <li>Alle anderen mit Ihrem Konto verknüpften Daten</li>
+      </ul>
+
+      <h3>Was nicht gelöscht wird</h3>
+      <ul>
+        <li>Kopien Ihrer Karte, die andere Nutzer bereits erhalten haben, bleiben in deren Kontaktliste, wie es bei einer Visitenkarte aus Papier auch wäre</li>
+        <li>Gesendetes Feedback, weil es anonym ist und sich Ihrem Konto nicht zuordnen lässt</li>
+        <li>Absturzberichte, die Ihrem Konto nicht zugeordnet sind und bei Google nach 90 Tagen ablaufen</li>
       </ul>
 
       <div class="panel panel--warn">
         <span class="panel__label">Wichtiger Hinweis</span>
-        <p>Die Löschung ist unwiderruflich. Nach der Löschung können Ihre Daten nicht wiederhergestellt werden.</p>
+        <p>Nach Ablauf der 30-tägigen Widerrufsfrist ist die Löschung unwiderruflich. Ihre Daten können danach nicht wiederhergestellt werden.</p>
       </div>
 
       <h2 id="kontakt"><span class="legal__num">10</span>Kontakt</h2>
@@ -358,7 +408,7 @@
         &copy; <span id="year">2026</span> Tap2Card App by Marko Nonninger. Diese
         Datenschutzerklärung wurde erstellt für die Anforderungen von Google Play
         und dem Apple App Store.<br>
-        Letzte Aktualisierung: <time datetime="2026-11-14">14. November 2026</time>
+        Letzte Aktualisierung: <time datetime="2026-12-06">6. Dezember 2026</time>
       </p>
 
     </article>

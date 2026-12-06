@@ -95,7 +95,7 @@
       <div class="doc-meta">
         <span class="doc-meta__item">
           <span class="doc-meta__key">Last updated</span>
-          <span class="doc-meta__val"><time datetime="2026-11-14">14 November 2026</time></span>
+          <span class="doc-meta__val"><time datetime="2026-12-06">6 December 2026</time></span>
         </span>
         <span class="doc-meta__item">
           <span class="doc-meta__key">Applies to</span>
@@ -139,9 +139,10 @@
       <div class="callout">
         <span class="callout__label">Summary</span>
         <p>
-          The Tap2Card app only collects data that you consciously enter
-          (business card information, profile pictures). We do not sell your
-          data and do not share it without your consent.
+          Tap2Card stores what you put on your card, the cards you receive and
+          your notes on them, and which designs you have bought. Release builds
+          also send anonymous crash reports so we can fix crashes. We do not
+          sell your data, show no ads and do not track you.
         </p>
       </div>
 
@@ -165,15 +166,44 @@
 
       <h3>Data you provide</h3>
       <ul>
-        <li><strong>Business card information:</strong> Name, job title, company, email address, phone number, website, address</li>
-        <li><strong>Profile pictures:</strong> Photos for your digital business card</li>
-        <li><strong>Received business cards:</strong> Contact details from other users shared via NFC, QR code, or link</li>
+        <li><strong>Business card information:</strong> Name, job title, company, email address, phone number</li>
+        <li><strong>Images:</strong> Your profile photo and your company logo</li>
+        <li><strong>Card design:</strong> The design and colour you choose for your card</li>
+        <li><strong>Received business cards:</strong> The cards other users share with you via NFC, QR code, or link (their name, job title, company, email address, phone number, profile photo and card design), together with a record that your two accounts are connected</li>
+        <li><strong>Private notes:</strong> Notes you add to a received card. Only you can read them; the person whose card it is never sees them.</li>
+        <li><strong>Feedback:</strong> If you send feedback from the app, we store the message text together with the app version and the platform (Android or iOS). Feedback is anonymous: it carries no user ID and cannot be linked to your account. Please do not include personal data in it.</li>
       </ul>
 
-      <h3>Technical data</h3>
+      <h3>Purchases</h3>
       <ul>
-        <li><strong>Account information:</strong> Email address for authentication. You can sign in with an email address and password, with Sign in with Apple, or with a Google account.</li>
-        <li><strong>Device information:</strong> Operating system version (Android or iOS), app version</li>
+        <li><strong>Owned designs and colours:</strong> When you buy a card design or colour, we record on your account which item you own, so it is available on every device you sign in to.</li>
+        <li><strong>Purchase reference:</strong> With it we keep the store's reference to the purchase (a Google Play purchase token or an App Store transaction), so the purchase can be verified with Google or Apple and removed again if it is refunded.</li>
+        <li><strong>Payment:</strong> Payment is handled entirely by Google Play or the Apple App Store. We never receive or store your card number, bank details or other payment data.</li>
+      </ul>
+
+      <h3>Crash reports</h3>
+      <p>
+        Release versions of the app use <strong>Firebase Crashlytics</strong>, a
+        service of Google, to report crashes. When the app crashes, a report is
+        sent the next time you open it. It contains:
+      </p>
+      <ul>
+        <li>The stack trace of the crash and the state of the app at that moment</li>
+        <li>Device information such as model, operating system version, app version, free memory and disk space, and orientation</li>
+        <li>A Crashlytics installation ID and a Firebase installation ID: random identifiers for this installation of the app, not for you</li>
+      </ul>
+      <p>
+        Crash reports contain no user ID, no card data, no custom data and no
+        logs, and cannot be linked to your account. Google keeps them for 90
+        days. We rely on our legitimate interest in a working, stable app.
+        Development builds send no crash reports.
+      </p>
+
+      <h3>Account and technical data</h3>
+      <ul>
+        <li><strong>Account information:</strong> Your email address, used to sign in. You can sign in with an email address and password, with Sign in with Apple, or with your Google account. If you use Apple or Google, that provider confirms your identity and passes us your email address; we never see your Apple or Google password.</li>
+        <li><strong>Sign in with Apple:</strong> If you sign in with Apple, we store a token from Apple so that the connection can be revoked with Apple when you delete your account.</li>
+        <li><strong>Device information:</strong> App version and platform (Android or iOS), sent with feedback and with crash reports as described above</li>
       </ul>
 
       <h2 id="permissions"><span class="legal__num">03</span>App Permissions</h2>
@@ -222,24 +252,34 @@
         <li><strong>App functionality:</strong> To create, store, and share your digital business card</li>
         <li><strong>Contact management:</strong> Storing received business cards in your personal contact list</li>
         <li><strong>Sharing:</strong> Providing your business card via NFC, QR code, or shareable links</li>
-        <li><strong>Support:</strong> Resolving technical issues</li>
+        <li><strong>Purchases:</strong> Unlocking the designs and colours you bought and keeping them on your account</li>
+        <li><strong>Stability:</strong> Finding and fixing crashes using crash reports</li>
+        <li><strong>Support and improvement:</strong> Resolving technical issues and reading your feedback</li>
       </ul>
 
       <h2 id="sharing"><span class="legal__num">05</span>Data Sharing</h2>
       <p><strong>We do not sell your data!</strong></p>
       <p>Your data is only shared in the following cases:</p>
       <ul>
-        <li><strong>Business card exchange:</strong> When you consciously share your business card with other users (via NFC, QR code, or link)</li>
-        <li><strong>Technical service providers:</strong> Only for app operation (Supabase for backend services and data storage)</li>
+        <li><strong>Business card exchange:</strong> When you consciously share your business card with other users (via NFC, QR code, or link). A shared link opens a web page with your card that anyone who has the link can view for 30 days; a link written to an NFC tag does not expire.</li>
+        <li>
+          <strong>Technical service providers:</strong> Only for operating the app:
+          <ul>
+            <li><strong>Supabase</strong> &mdash; backend services and data storage (account, cards, notes, purchases, feedback)</li>
+            <li><strong>Google</strong> &mdash; crash reports (Firebase Crashlytics), purchases through Google Play billing, and Sign in with Google</li>
+            <li><strong>Apple</strong> &mdash; purchases through the App Store and Sign in with Apple</li>
+          </ul>
+        </li>
         <li><strong>Legal requirements:</strong> When required by law</li>
       </ul>
 
       <div class="panel">
         <span class="panel__label">Note on transfers</span>
         <p>
-          Our service provider may process data outside Switzerland, the EEA,
-          the United Kingdom and South Africa, including in the United States.
-          Transfers are made under the data processing terms of the provider.
+          Our service providers (Supabase, Google and Apple) may process data
+          outside Switzerland, the EEA, the United Kingdom and South Africa,
+          including in the United States. Transfers are made under the data
+          processing terms of the respective provider.
           For users in South Africa, transfers take place because they are
           necessary to provide the service you request and under provider terms
           that offer protection comparable to POPIA (section 72 POPIA).
@@ -323,7 +363,7 @@
       <ul>
         <li><strong>In the app (recommended):</strong> Go to <strong>Settings &rarr; Delete account</strong> and confirm</li>
         <li><strong>By email request:</strong> If you can no longer access the app, contact us through the channels listed below</li>
-        <li><strong>30-day grace period:</strong> Your account is scheduled for deletion and you are signed out. For 30 days you can cancel by simply signing in again; after that it is permanently deleted</li>
+        <li><strong>30-day grace period:</strong> Deletion is a soft delete at first. Your account is scheduled for deletion and you are signed out; your data stays stored for 30 days, and you can cancel by simply signing in again. After 30 days it is permanently deleted</li>
         <li><strong>Sign in with Apple:</strong> if you signed in with Apple, that grant is revoked with Apple on your behalf once the deletion becomes permanent</li>
       </ul>
       <p>See our <a href="delete-account/">account deletion page</a> for full details.</p>
@@ -332,14 +372,22 @@
       <ul>
         <li>Your user account and login credentials</li>
         <li>Your created business card and all associated information</li>
-        <li>Uploaded profile pictures</li>
-        <li>Received business cards in your contact list</li>
+        <li>Uploaded profile photos and company logos</li>
+        <li>Received business cards in your contact list and your private notes on them</li>
+        <li>The record of the designs and colours you bought</li>
         <li>All other data associated with your account</li>
+      </ul>
+
+      <h3>What is not deleted</h3>
+      <ul>
+        <li>Copies of your card that other users have already received stay in their contact lists, as a paper business card would</li>
+        <li>Feedback you sent, because it is anonymous and cannot be linked to your account</li>
+        <li>Crash reports, which are not linked to your account and expire at Google after 90 days</li>
       </ul>
 
       <div class="panel panel--warn">
         <span class="panel__label">Important notice</span>
-        <p>Deletion is irreversible. After deletion, your data cannot be recovered.</p>
+        <p>Once the 30-day grace period has passed, deletion is irreversible. Your data cannot be recovered after that.</p>
       </div>
 
       <h2 id="contact"><span class="legal__num">10</span>Contact</h2>
@@ -355,7 +403,7 @@
       <p class="legal__foot">
         &copy; <span id="year">2026</span> Tap2Card App by Marko Nonninger. This privacy
         policy was created for the requirements of Google Play and the Apple App Store.<br>
-        Last updated: <time datetime="2026-11-14">14 November 2026</time>
+        Last updated: <time datetime="2026-12-06">6 December 2026</time>
       </p>
 
     </article>

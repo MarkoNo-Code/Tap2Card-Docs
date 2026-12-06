@@ -29,13 +29,12 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
       bei Löschung, NFC-Verhalten unter iOS). Das Datum steht jetzt konsistent auf
       dem 09.09.2026. Die Änderungen bilden ab, was der Code tut — sie sind keine
       Rechtsberatung.
-- [ ] **Nicht geprüft: was Tap2Card sonst noch verarbeitet.** Für Ausgetrunken
-      wurde das systematisch durchgegangen (Firebase, Maps, Billing, Auth-Provider).
-      Für Tap2Card steht nur fest: Supabase, Google Play Billing, Anmeldung per
-      E-Mail / Apple / Google. **Kein** Firebase, **kein** Analytics, **kein**
-      Crashlytics. Ob die Policy damit vollständig ist, ist nicht abschliessend
-      geprüft — die sechs In-App-Käufe (Kartendesigns) tauchen im Text
-      beispielsweise nirgends auf.
+- [x] **Geprüft am 06.12.2026: was Tap2Card verarbeitet.** Datenschutztexte (EN/DE) gegen
+      den Code abgeglichen: Kartenfelder (ohne Website/Adresse), Firmenlogo, private Notizen,
+      anonymes Feedback, In-App-Käufe (Entitlements mit Kauftoken, keine Zahlungsdaten),
+      Firebase Crashlytics (nur Release, keine User-ID), Anmeldung per E-Mail / Apple / Google,
+      30-Tage-Löschung. Dienstleister: Supabase, Google, Apple. Ändert sich, was die Apps
+      erheben, beide Sprachfassungen und das Play-Formular „Datensicherheit“ nachziehen.
 
 ## 3b. Nutzungsbedingungen (seit 06.12.2026)
 
