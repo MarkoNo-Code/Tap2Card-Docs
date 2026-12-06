@@ -59,8 +59,9 @@ Seiten änderst, spiegle sie dorthin, sonst laufen die beiden auseinander.
 ## Produktseite
 
 - **Screenshots** in `assets/img/screens/` sind die Play-Store-Screenshots vom
-  21.07.2026 (`Tap2Card/Design/PlayStore-Presentation/`), als JPEG verkleinert
-  (449 × 1000). Wenn sich die Oberfläche ändert, dort neu aufnehmen und ersetzen.
+  21.07.2026, als JPEG verkleinert (449 × 1000). Deren Ordner gibt es nicht mehr;
+  die aktuellen Store-Bilder liegen in `Tap2Card/Design/Store-Graphics/`. Wenn
+  sich die Oberfläche ändert, neu aufnehmen und ersetzen.
 - **Store-Badges** in `assets/img/badges/` sind die offiziellen, unverändert — eine
   Kopie derselben Dateien wie in `Tap2Card/web/assets/badges/`.
 - **Store-Links:** Play `com.tap2card`, App Store `id6760622313` (dieselben wie auf
