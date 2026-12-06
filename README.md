@@ -79,7 +79,7 @@ Seiten änderst, spiegle sie dorthin, sonst laufen die beiden auseinander.
   `assets/img/phone-status.svg` als Statusleiste, die Gestenleiste per CSS. Neue
   Screenshots ebenfalls ohne Statusleiste aufnehmen, sonst steht sie doppelt da.
 - Aussagen über Funktionen nur, wenn der Code sie trägt (z. B. sucht die Kartensuche
-  in Name, Firma und E-Mail).
+  in Name, Position, Firma und E-Mail).
 
 ## Design-Familie
 
