@@ -33,7 +33,8 @@ gewandert (nicht versioniert). Hier nur, was öffentlich ausgeliefert werden sol
       den Code abgeglichen: Kartenfelder (ohne Website/Adresse), Firmenlogo, private Notizen,
       anonymes Feedback, In-App-Käufe (Entitlements mit Kauftoken, keine Zahlungsdaten),
       Firebase Crashlytics (nur Release, keine User-ID), Anmeldung per E-Mail / Apple / Google,
-      30-Tage-Löschung. Dienstleister: Supabase, Google, Apple. Ändert sich, was die Apps
+      30-Tage-Löschung. Dienstleister: Supabase, Google, Apple, seit 28.12.2026 auch Cloudflare
+      (Turnstile, Bot-Prüfung ab 0.5.2 / 1.5.2). Ändert sich, was die Apps
       erheben, beide Sprachfassungen und das Play-Formular „Datensicherheit“ nachziehen.
 
 ## 3b. Nutzungsbedingungen (seit 06.12.2026)

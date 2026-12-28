@@ -95,7 +95,7 @@
       <div class="doc-meta">
         <span class="doc-meta__item">
           <span class="doc-meta__key">Stand</span>
-          <span class="doc-meta__val"><time datetime="2026-12-06">6. Dezember 2026</time></span>
+          <span class="doc-meta__val"><time datetime="2026-12-28">28. Dezember 2026</time></span>
         </span>
         <span class="doc-meta__item">
           <span class="doc-meta__key">Gilt für</span>
@@ -210,6 +210,7 @@
       <ul>
         <li><strong>Kontoinformationen:</strong> Deine E-Mail-Adresse zur Anmeldung. Die Anmeldung ist per E-Mail und Passwort, mit &bdquo;Mit Apple anmelden&ldquo; oder mit deinem Google-Konto möglich. Nutzt du Apple oder Google, bestätigt dieser Anbieter deine Identität und übermittelt uns deine E-Mail-Adresse; dein Apple- oder Google-Passwort sehen wir nie.</li>
         <li><strong>&bdquo;Mit Apple anmelden&ldquo;:</strong> Meldest du dich mit Apple an, speichern wir ein Token von Apple, damit die Verknüpfung bei der Löschung deines Kontos bei Apple widerrufen werden kann.</li>
+        <li><strong>Bot-Prüfung:</strong> Wenn du ein Konto mit deiner E-Mail-Adresse erstellst, dich mit E-Mail und Passwort anmeldest oder eine E-Mail zum Zurücksetzen des Passworts anforderst, kann die App eine Prüfung mit Cloudflare Turnstile ausführen, um automatisierte Anfragen fernzuhalten. Sie läuft im Hintergrund, ohne Rätsel. Bei der Anmeldung mit Apple oder Google kommt sie nicht zum Einsatz. Was Cloudflare dabei erhält, steht unter <a href="#weitergabe">Datenweitergabe</a>.</li>
         <li><strong>Geräteinformationen:</strong> App-Version und Plattform (Android oder iOS), übermittelt mit Feedback und, wie oben beschrieben, mit Absturzberichten</li>
       </ul>
 
@@ -226,7 +227,7 @@
             <h3>NFC-Berechtigung</h3>
           </div>
           <p><span class="perm-card__key">Zweck</span> Ermöglicht das Teilen und Empfangen von Visitenkarten durch Berühren zweier Geräte oder das Beschreiben von NFC-Tags. Unter iOS läuft der Austausch zwischen zwei Geräten über Bluetooth; NFC dient dort dem Beschreiben von Tags.</p>
-          <p><span class="perm-card__key">Verwendung</span> NFC wird nur aktiviert, wenn du die Tap-to-Share- oder Write-to-Tag-Funktion nutzen</p>
+          <p><span class="perm-card__key">Verwendung</span> NFC wird nur aktiviert, wenn du die Tap-to-Share- oder Write-to-Tag-Funktion nutzt</p>
         </div>
 
         <div class="perm-card">
@@ -261,6 +262,7 @@
         <li><strong>Teilen:</strong> Bereitstellung deiner Visitenkarte über NFC, QR-Code oder teilbare Links</li>
         <li><strong>Käufe:</strong> Freischalten der gekauften Designs und Farben und deren Zuordnung zu deinem Konto</li>
         <li><strong>Stabilität:</strong> Finden und Beheben von Abstürzen anhand von Absturzberichten</li>
+        <li><strong>Sicherheit:</strong> Schutz von Registrierung, Anmeldung und Passwort-Zurücksetzung vor automatisierten Anfragen</li>
         <li><strong>Support und Verbesserung:</strong> Behebung von technischen Problemen und Auswertung deines Feedbacks</li>
       </ul>
 
@@ -275,6 +277,23 @@
             <li><strong>Supabase</strong> &mdash; Backend-Services und Datenspeicherung (Konto, Karten, Notizen, Käufe, Feedback)</li>
             <li><strong>Google</strong> &mdash; Absturzberichte (Firebase Crashlytics), Käufe über Google Play Billing und die Anmeldung mit Google</li>
             <li><strong>Apple</strong> &mdash; Käufe über den App Store und &bdquo;Mit Apple anmelden&ldquo;</li>
+            <li>
+              <strong>Cloudflare</strong> &mdash; die Bot-Prüfung (Cloudflare
+              Turnstile). Cloudflare erhält deine IP-Adresse, technische Angaben
+              zur Browser-Komponente deines Geräts (User-Agent und
+              TLS-Fingerabdruck) und einen Schlüssel, der unsere App
+              kennzeichnet. Deine E-Mail-Adresse, dein Passwort und deine Karten
+              erhält Cloudflare nicht. Wir bekommen einen einmaligen Code zurück,
+              der nur zeigt, ob die Prüfung bestanden wurde. Cloudflare führt die
+              Prüfung in unserem Auftrag durch; wir stützen uns dabei auf unser
+              berechtigtes Interesse, Konten vor Missbrauch zu schützen.
+              Ausserdem nutzt Cloudflare diese Angaben in eigener Verantwortung,
+              um seine Bot-Erkennung zu verbessern, und gibt an, damit keine
+              Personen zu identifizieren, zu profilieren oder gezielt
+              anzusprechen. Mehr dazu in Cloudflares
+              <a href="https://www.cloudflare.com/turnstile-privacy-policy/" hreflang="en" rel="noopener">Turnstile Privacy Addendum</a> und
+              <a href="https://www.cloudflare.com/privacypolicy/" hreflang="en" rel="noopener">Datenschutzerklärung</a> (auf Englisch).
+            </li>
           </ul>
         </li>
         <li><strong>Rechtliche Anforderungen:</strong> Wenn gesetzlich vorgeschrieben</li>
@@ -283,7 +302,7 @@
       <div class="panel">
         <span class="panel__label">Hinweis zur Übermittlung</span>
         <p>
-          Unsere Dienstleister (Supabase, Google und Apple) können Daten
+          Unsere Dienstleister (Supabase, Google, Apple und Cloudflare) können Daten
           ausserhalb der Schweiz, des EWR, des Vereinigten Königreichs und
           Südafrikas verarbeiten, auch in den Vereinigten Staaten. Die
           Übermittlung erfolgt auf Grundlage der Datenverarbeitungsbedingungen
@@ -427,7 +446,7 @@
         &copy; <span id="year">2026</span> Tap2Card App by Marko Nonninger. Diese
         Datenschutzerklärung wurde erstellt für die Anforderungen von Google Play
         und dem Apple App Store.<br>
-        Letzte Aktualisierung: <time datetime="2026-12-06">6. Dezember 2026</time>
+        Letzte Aktualisierung: <time datetime="2026-12-28">28. Dezember 2026</time>
       </p>
 
     </article>

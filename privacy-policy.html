@@ -95,7 +95,7 @@
       <div class="doc-meta">
         <span class="doc-meta__item">
           <span class="doc-meta__key">Last updated</span>
-          <span class="doc-meta__val"><time datetime="2026-12-06">6 December 2026</time></span>
+          <span class="doc-meta__val"><time datetime="2026-12-28">28 December 2026</time></span>
         </span>
         <span class="doc-meta__item">
           <span class="doc-meta__key">Applies to</span>
@@ -208,6 +208,7 @@
       <ul>
         <li><strong>Account information:</strong> Your email address, used to sign in. You can sign in with an email address and password, with Sign in with Apple, or with your Google account. If you use Apple or Google, that provider confirms your identity and passes us your email address; we never see your Apple or Google password.</li>
         <li><strong>Sign in with Apple:</strong> If you sign in with Apple, we store a token from Apple so that the connection can be revoked with Apple when you delete your account.</li>
+        <li><strong>Bot check:</strong> When you create an account with your email address, sign in with your email and password, or ask for a password reset email, the app may run a check with Cloudflare Turnstile to keep automated requests out. It runs in the background, without a puzzle. Signing in with Apple or Google does not use it. <a href="#sharing">Data Sharing</a> explains what Cloudflare receives.</li>
         <li><strong>Device information:</strong> App version and platform (Android or iOS), sent with feedback and with crash reports as described above</li>
       </ul>
 
@@ -259,6 +260,7 @@
         <li><strong>Sharing:</strong> Providing your business card via NFC, QR code, or shareable links</li>
         <li><strong>Purchases:</strong> Unlocking the designs and colours you bought and keeping them on your account</li>
         <li><strong>Stability:</strong> Finding and fixing crashes using crash reports</li>
+        <li><strong>Security:</strong> Protecting sign-up, sign-in and password reset against automated requests</li>
         <li><strong>Support and improvement:</strong> Resolving technical issues and reading your feedback</li>
       </ul>
 
@@ -273,6 +275,21 @@
             <li><strong>Supabase</strong> &mdash; backend services and data storage (account, cards, notes, purchases, feedback)</li>
             <li><strong>Google</strong> &mdash; crash reports (Firebase Crashlytics), purchases through Google Play billing, and Sign in with Google</li>
             <li><strong>Apple</strong> &mdash; purchases through the App Store and Sign in with Apple</li>
+            <li>
+              <strong>Cloudflare</strong> &mdash; the bot check (Cloudflare
+              Turnstile). Cloudflare receives your IP address, technical details
+              of your device's browser component (user agent and TLS
+              fingerprint) and a key that identifies our app. It does not
+              receive your email address, your password or your cards. We get
+              back a one-time code that only shows whether the check was passed.
+              Cloudflare carries out the check on our behalf, and we rely on our
+              legitimate interest in protecting accounts from abuse. Cloudflare
+              also uses these details under its own responsibility to improve
+              its bot detection, and states that it does not use them to
+              identify, profile or target individuals. More in Cloudflare's
+              <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener">Turnstile Privacy Addendum</a> and
+              <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">privacy policy</a>.
+            </li>
           </ul>
         </li>
         <li><strong>Legal requirements:</strong> When required by law</li>
@@ -281,7 +298,7 @@
       <div class="panel">
         <span class="panel__label">Note on transfers</span>
         <p>
-          Our service providers (Supabase, Google and Apple) may process data
+          Our service providers (Supabase, Google, Apple and Cloudflare) may process data
           outside Switzerland, the EEA, the United Kingdom and South Africa,
           including in the United States. Transfers are made under the data
           processing terms of the respective provider.
@@ -422,7 +439,7 @@
       <p class="legal__foot">
         &copy; <span id="year">2026</span> Tap2Card App by Marko Nonninger. This privacy
         policy was created for the requirements of Google Play and the Apple App Store.<br>
-        Last updated: <time datetime="2026-12-06">6 December 2026</time>
+        Last updated: <time datetime="2026-12-28">28 December 2026</time>
       </p>
 
     </article>
