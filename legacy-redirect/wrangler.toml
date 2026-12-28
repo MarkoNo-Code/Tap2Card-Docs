@@ -1,0 +1,6 @@
+# Redirects the former legal site to this one. Deploy from this folder: npx wrangler deploy
+name = "tap2card-legal"
+main = "worker.js"
+compatibility_date = "2026-06-14"
+workers_dev = true
+preview_urls = false

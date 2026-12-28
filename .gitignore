@@ -5,3 +5,6 @@ _deploy/
 
 # macOS Finder metadata
 .DS_Store
+
+# Wrangler cache
+.wrangler/
